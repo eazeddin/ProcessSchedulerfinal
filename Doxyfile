@@ -1,0 +1,25 @@
+# Doxyfile auto-generated for Scheduling Simulator
+PROJECT_NAME           = "Scheduling Simulator"
+PROJECT_BRIEF          = "Auto-annotated codebase prepared for Doxygen"
+OUTPUT_DIRECTORY       = docs
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+FILE_PATTERNS          = *.h *.hpp *.c *.cc *.cpp *.py *.js *.ts *.jsx *.tsx
+INPUT                  = .
+QUIET                  = NO
+WARN_AS_ERROR          = NO
+WARN_IF_UNDOCUMENTED   = NO
+JAVADOC_AUTOBRIEF      = YES
+QT_AUTOBRIEF           = YES
+MULTILINE_CPP_IS_BRIEF = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+MARKDOWN_SUPPORT       = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+ALPHABETICAL_INDEX     = YES
+FULL_PATH_NAMES        = NO
+GENERATE_TREEVIEW      = YES
+HTML_DYNAMIC_SECTIONS  = YES
